@@ -1,0 +1,110 @@
+
+/* Neón para títulos y botones */
+h1, h2, h3, h4, h5, h6, .btn, .card-title {
+  color: #00fff7;
+  text-shadow:
+    0 0 5px #00fff7,
+    0 0 10px #00fff7,
+    0 0 20px #00fff7,
+    0 0 40px #00fff7;
+  transition: color 0.7s ease, text-shadow 0.7s ease;
+}
+
+/* Neón para modo claro más suave */
+body[data-bs-theme="light"] h1,
+body[data-bs-theme="light"] h2,
+body[data-bs-theme="light"] h3,
+body[data-bs-theme="light"] h4,
+body[data-bs-theme="light"] h5,
+body[data-bs-theme="light"] h6,
+body[data-bs-theme="light"] .btn,
+body[data-bs-theme="light"] .card-title {
+  color: #007f7f;
+  text-shadow:
+    0 0 3px #007f7f,
+    0 0 6px #007f7f;
+}
+
+/* Bordes y sombras neón para botones */
+.btn-outline-primary, .btn-outline-light, .btn-outline-secondary {
+  border-color: #00fff7;
+  color: #00fff7;
+  box-shadow:
+    0 0 5px #00fff7,
+    0 0 10px #00fff7;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-primary:hover, .btn-outline-light:hover, .btn-outline-secondary:hover {
+  background-color: #00fff7;
+  color: #121212;
+  box-shadow:
+    0 0 20px #00fff7,
+    0 0 30px #00fff7;
+}
+
+/* Modo claro para botones */
+body[data-bs-theme="light"] .btn-outline-primary,
+body[data-bs-theme="light"] .btn-outline-light,
+body[data-bs-theme="light"] .btn-outline-secondary {
+  border-color: #007f7f;
+  color: #007f7f;
+  box-shadow:
+    0 0 3px #007f7f;
+}
+
+body[data-bs-theme="light"] .btn-outline-primary:hover,
+body[data-bs-theme="light"] .btn-outline-light:hover,
+body[data-bs-theme="light"] .btn-outline-secondary:hover {
+  background-color: #007f7f;
+  color: #f8f9fa;
+  box-shadow:
+    0 0 10px #007f7f,
+    0 0 15px #007f7f;
+}
+
+/* Cards con sombra neón */
+.card {
+  background-color: #1e1e1e;
+  color: #ffffff;
+  box-shadow:
+    0 0 10px #00fff7;
+  transition: box-shadow 0.7s ease;
+}
+
+body[data-bs-theme="light"] .card {
+  background-color: #f8f9fa;
+  color: #121212;
+  box-shadow:
+    0 0 10px #007f7f;
+}
+/* Aumentar tamaño y animar imagen de perfil */
+img.rounded-circle.mb-3.shadow {
+  width: 250px;      /* Más grande que 160px */
+  height: 250px;
+  transition: transform 0.406s ease-in-out;
+  animation: pulseZoom 2s infinite alternate;
+  cursor: pointer; /* Opcional: cambia el cursor para indicar interactividad */
+}
+
+@keyframes pulseZoom {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.4);
+  }
+  50% {
+    transform: scale(1.1);
+    box-shadow: 0 0 30px rgba(255, 255, 255, 0.7);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.4);
+  }
+}
+
+/* Opcional: al pasar el mouse, aumenta un poco más */
+img.rounded-circle.mb-3.shadow:hover {
+  transform: scale(1.15);
+  box-shadow: 0 0 40px rgba(255, 255, 255, 0.9);
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
